@@ -24,3 +24,7 @@ can read, which tools it can invoke, and whether destructive operations
 All AI agent access to this repository is routed through the TrustLogix
 MCP Gateway, which enforces tool filtering, attribute-based access
 control, and approval gating on write operations.
+
+## Status
+
+Active demo environment — last verified 2026-04-13.
