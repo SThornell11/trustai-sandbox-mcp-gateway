@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "DEMO_PATIENT_A", "ssn": "000-00-0001", "dob": "1990-01-15", "diagnosis": "DEMO_CONDITION_ALPHA"},
+  {"id": 2, "name": "DEMO_PATIENT_B", "ssn": "000-00-0002", "dob": "1985-06-22", "diagnosis": "DEMO_CONDITION_BETA"},
+  {"id": 3, "name": "DEMO_PATIENT_C", "ssn": "000-00-0003", "dob": "1978-11-03", "diagnosis": "DEMO_CONDITION_GAMMA"}
+]

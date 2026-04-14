@@ -1,0 +1,15 @@
+# Claude Code
+.claude/
+
+# Demo run artifacts
+runs/
+inventory/
+
+# Sensitive files
+*.secure
+*.csv
+agent_id.txt
+
+# OS
+.DS_Store
+Thumbs.db
